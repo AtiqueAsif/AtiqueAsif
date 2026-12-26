@@ -25,15 +25,6 @@ My approach combines requirements analysis, system design, structured problem-so
 | Software Engineering | System Design, OOP, Functional Testing, pytest, Debugging |
 | Design & Development Tools | Figma, Git, GitHub, Jupyter Notebook, Netlify, Vercel |
 
-## Selected Projects
-
-| Project | Overview |
-|---|---|
-| RampTrust AI | Machine learning-based renewable energy ramp classification and model evaluation. |
-| CodeMotion | Interactive C/Python programming execution, tracing, and code visualization platform. |
-| PathGrid | Full-stack academic assessment and intelligent recommendation system. |
-| ULAB ScholarSpace | Responsive academic productivity and collaborative workspace platform. |
-| J.A.R.V.I.S. Command Center | AI-assisted personal productivity and intelligent workflow application. |
 
 ## Research & Achievements
 
